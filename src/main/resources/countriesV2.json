@@ -35,25 +35,32 @@
 		},
 		"gini": null,
 		"languages": [
-			{
-				"iso639_1": "ps",
-				"iso639_2": "pus",
-				"name": "Pashto",
-				"nativeName": "\u067e\u069a\u062a\u0648"
-			},
-			{
-				"iso639_1": "uz",
-				"iso639_2": "uzb",
-				"name": "Uzbek",
-				"nativeName": "O\u02bbzbek"
-			},
-			{
-				"iso639_1": "tk",
-				"iso639_2": "tuk",
-				"name": "Turkmen",
-				"nativeName": "T\u00fcrkmen"
-			}
+  			{
+    			"iso639_1": "fa",
+    			"iso639_2": "fas",
+    			"name": "Dari Persian",
+    			"nativeName": "دری"
+  			},
+  			{
+    			"iso639_1": "ps",
+    			"iso639_2": "pus",
+    			"name": "Pashto",
+    			"nativeName": "پښتو"
+  			},
+  			{
+    			"iso639_1": "uz",
+    			"iso639_2": "uzb",
+    			"name": "Uzbek",
+    			"nativeName": "Oʻzbek"
+  			},
+  			{
+    			"iso639_1": "tk",
+    			"iso639_2": "tuk",
+    			"name": "Turkmen",
+    			"nativeName": "Türkmen"
+  			}
 		],
+
 		"latlng": [
 			33,
 			65
